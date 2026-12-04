@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using GFWlist Generator
-# Last modified: 2026-11-28 03:16:00 CST
+# Last modified: 2026-12-04 23:31:32 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
@@ -3023,6 +3023,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pximg.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=python.com.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=qbittorrent.org
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=qgcmz.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=qgirl.com.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=qi-gong.me
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=qianbai.tw
@@ -4026,6 +4027,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=w-pool.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=w3s.link
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=waffle1999.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=waifulabs.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=wainao.me
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=walletconnect.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=walletconnect.org
