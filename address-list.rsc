@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using GFWlist Generator
-# Last modified: 2026-12-04 23:31:32 CST
+# Last modified: 2026-12-12 05:35:03 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
@@ -549,6 +549,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=businessinsider.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=businesstoday.com.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=busu.org
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=buygpt.pro
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=buzzorange.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=buzzsprout.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=bvpn.com
@@ -791,6 +792,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=codeskulptor.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=cofacts.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=coffeemanga.to
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=cohere.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=coinbase.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=coinbene.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=coinex.com
