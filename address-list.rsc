@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using GFWlist Generator
-# Last modified: 2026-12-17 23:30:06 CST
+# Last modified: 2026-12-18 21:30:03 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
