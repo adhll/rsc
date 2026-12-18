@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using GFWlist Generator
-# Last modified: 2026-12-18 21:30:03 CST
+# Last modified: 2026-12-19 02:30:44 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
@@ -1075,6 +1075,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=eevpn.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=efksoft.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=efukt.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ehgt.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=eic-av.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=eireinikotaerukai.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=eksisozluk.com
@@ -2086,6 +2087,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=itemfix.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=itiger.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=itigerup.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=itsacg.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=itshidden.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=itweet.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=iuhrdf.org
@@ -2654,6 +2656,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nfscofficial.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nftstorage.link
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nga.mil
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nhentai.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nhentai.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nic.cz.cc
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nic.gov
