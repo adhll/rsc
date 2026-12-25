@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using GFWlist Generator
-# Last modified: 2026-12-19 02:30:44 CST
+# Last modified: 2026-12-26 00:06:24 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
@@ -4083,6 +4083,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=weijingsheng.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=weiming.info
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=weisuo.ws
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=welib.gl
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=welt.de
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=wemigrate.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=wengewang.org
