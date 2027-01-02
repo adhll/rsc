@@ -1,5 +1,5 @@
 # MikroTik RouterOS DNS Forward Rules using GFWlist Generator
-# Last modified: 2026-12-28 17:01:32 CST
+# Last modified: 2027-01-03 01:15:23 CST
 # Telegram @hkgali https://t.me/hkgali
 # 
 /ip dns static
@@ -72,6 +72,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=881903.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=89-64.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=8964museum.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=8world.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=8z1.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=91dasai.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=91porn.com
@@ -144,6 +145,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=aiosearch.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=aiph.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=airconsole.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=airforce.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=airitilibrary.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=airuniversity.af.edu
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=airvpn.org
@@ -197,6 +199,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=android.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=androidapksfree.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=androidify.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=androidpolice.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=androidtv.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=andygod.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=angela-merkel.de
@@ -700,6 +703,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinafreepress.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinagfw.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinahorizon.org
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinalawtranslate.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinamule.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinanewscenter.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=chinapress.com.my
@@ -939,6 +943,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=deepai.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=deepmind.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=deezer.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=defense.gov
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=deja.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=delcamp.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=demo.unlock-music.dev
@@ -1001,6 +1006,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=dockerstatus.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=docs.new
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=documentingreality.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=dogpile.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=doh.sb
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=dolc.de
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=dolf.org.hk
@@ -1159,6 +1165,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=extmatrix.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=eyevio.jp
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=eyny.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ezsub.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=f-droid.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=f2pool.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=f8.com
@@ -1439,6 +1446,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettr.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettyimages.ae
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettyimages.ca
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettyimages.co.uk
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettyimages.de
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettyimages.hk
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gettyimages.in
@@ -1797,6 +1805,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=gzone-anime.info
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=h-china.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=h-moe.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=hack.chat
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=hackmd.io
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=hackthatphone.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=haijiao.com
@@ -1821,6 +1830,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=hechaji.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=heeact.edu.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=hegre-art.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=heise.de
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=helixstudios.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=helloandroid.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=helloqueer.com
@@ -2039,6 +2049,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=indsr.org.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=inews-api.tvb.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=info-graf.fr
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=informat.ro
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=infosec.exchange
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=infura.io
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=inherit.live
@@ -2170,6 +2181,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=junauza.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=juoaa.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=justhost.ru
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=justice.gov
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=justmysocks.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=justmysocks1.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=justmysockscn.com
@@ -2188,6 +2200,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=kaotic.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=karayou.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=kards.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=kardz.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=kathmandupost.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=kawaiikawaii.jp
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=kawase.com
@@ -2392,6 +2405,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=manta.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=manus.im
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=manyvoices.news
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=mapcarta.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=marc.info
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=martau.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=martsangkagyuofficial.org
@@ -2595,6 +2609,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=mypopescu.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=myspacecdn.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=mytvsuper.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=myvideo.net.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=mywife.cc
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=naacoalition.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=naitik.net
@@ -2665,6 +2680,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=newtalk.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=newthuhole.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=newyorker.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nexitallysafe.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nexon.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nextapple.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nextdigital.com.hk
@@ -2716,6 +2732,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nordstromrack.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nordvpn.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nos.nl
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nostr.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=note.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=notepad-plus-plus.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=nottinghampost.com
@@ -2762,6 +2779,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=oculus.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=oculuscdn.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=odysee.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=odysseia.site
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=oex.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=officeoftibet.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ofile.org
@@ -2860,6 +2878,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pandora.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=panoramio.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pao-pao.net
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pari.cafe
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=parkansky.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=parler.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=parse.com
@@ -2881,6 +2900,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pcgamesn.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pcgamestorrents.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pcij.org
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pcmarket.com.hk
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pct.org.tw
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pdproxy.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=pds.nasa.gov
@@ -3240,6 +3260,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=search.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=search.yahoo.co.jp
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=searx.me
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=searx.space
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=seattlefdc.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=secretchina.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=secretgarden.no
@@ -3256,6 +3277,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=seezone.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sehuatang.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sehuatang.org
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=semafor.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sensortower.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sesawe.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sethwklein.net
@@ -3425,6 +3447,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ssl.webpack.de
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sspanel.net
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ssr.tools
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ssrn.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ssrshare.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ssrshare.us
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=ssrtool.com
@@ -3505,6 +3528,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=synapse.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=syncback.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=synergyse.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=synthid.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=syosetu.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=sysub.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=t-g.com
@@ -4088,6 +4112,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=wango.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=want-daily.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=wanz-factory.com
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=war.gov
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=warroom.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=waselpro.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=washingtonpost.com
@@ -4351,6 +4376,7 @@ add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist na
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=yobt.tv
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=yogichen.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=yomiuri.co.jp
+add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=yorkbbs.ca
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=you-get.org
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=you.com
 add type=FWD match-subdomain=yes forward-to=192.168.88.2 address-list=gfwlist name=youjizz.com
